@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imanbarati.github.io/iran-web-directory/sitemap.xml
